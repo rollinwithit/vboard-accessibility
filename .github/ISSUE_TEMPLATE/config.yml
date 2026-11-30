@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem (private)
+    url: https://github.com/rollinwithit/vboard-accessibility/security/advisories/new
+    about: Anything that could expose a stored password. Please do not open a public issue for it.
+  - name: Vboard itself
+    url: https://github.com/archisman-panigrahi/vboard/issues
+    about: Problems with the plain Vboard keyboard, without these add-ons, belong upstream.

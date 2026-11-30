@@ -1,0 +1,12 @@
+* text=auto
+*.py text eol=lf
+*.sh text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+SHA256SUMS text eol=lf
+
+# Private to this repository: left out of `git archive` and therefore of the public export.
+docs/vboard-upgrade-prompt.md export-ignore
+docs/GITLAB-IMPORT.md export-ignore
+.gitlab-ci.yml export-ignore

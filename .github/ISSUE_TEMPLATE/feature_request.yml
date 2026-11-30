@@ -1,0 +1,33 @@
+name: Feature request
+description: Something that would make the keyboard more usable for you
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is hard or impossible today?
+      description: Describe the task and how you do it now, including how many clicks it takes.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+  - type: dropdown
+    id: input
+    attributes:
+      label: How do you operate the computer?
+      options:
+        - Mouse or trackball, single clicks
+        - Head pointer or eye gaze
+        - Switch or scanning
+        - Touchscreen
+        - Physical keyboard available too
+        - Other (say in the description)
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Fits the ground rules
+      options:
+        - label: It works with single left clicks and never requires a physical key, drag or double-click.
+        - label: It can be undone and cannot take the working keyboard away.

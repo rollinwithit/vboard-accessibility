@@ -1,0 +1,31 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Live application data and credentials must not enter this source repository.
+**/data/
+vault.json
+vault.*.json
+*.lock
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+.ssh/
+.config/
+.local/
+private/
+backups/
+
+# Local state, test outputs and corpus/build inputs
+gtk-test/
+*-test-output.txt
+eng_sentences*.tsv*
+*.deb
+*.log
+.DS_Store

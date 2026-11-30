@@ -1,0 +1,39 @@
+Next-word model data and attribution — 10 October 2026
+
+Combined derived model: CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Primary corpus: English sentences contributed to Tatoeba by its community.
+https://tatoeba.org
+https://tatoeba.org/en/downloads
+Source license: Creative Commons Attribution 2.0 France (CC BY 2.0 FR).
+https://creativecommons.org/licenses/by/2.0/fr/
+Tatoeba's reuse guidance: https://en.wiki.tatoeba.org/articles/show/faq
+Contributor usernames from the sampled detailed export are supplied in
+NEXT-WORD-AUTHORS.txt. Unowned sentences are credited to the Tatoeba community.
+No endorsement by Tatoeba or its contributors is implied.
+
+Source archive:
+https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences_detailed.tsv.bz2
+Archive SHA-256: d2c8fc271db70967cbf6e74069b34f394eccccca4a61fc84039e0f0549016ee8
+Downloaded for this build: 10 October 2026.
+Sampled sentence records: 1,020,771 (even sentence IDs).
+Unique normalized sentence segments: 1,051,336.
+
+Transformations: normalize apostrophes and case; split at strong punctuation
+and digits; deduplicate segments; count adjacent pairs and triples; restrict
+to the existing English completion vocabulary; suppress frequently capitalized
+example names as unprompted predictions; require repeated occurrences; keep
+at most twenty successors per context, and the strongest 60,000 two-word
+contexts. The shipped file contains counts of short sequences, not a sentence
+archive. It is fixed data and is never trained on the user's typing.
+
+Vocabulary filtering and count-tie ranking use the wordfreq-derived list already
+bundled in the previous prediction upgrade, credited to Robyn Speer and the
+underlying corpus contributors under CC BY-SA 4.0. The installed
+PREDICTION-DATA-NOTICE.txt contains those complete source and license notices.
+This combined model is supplied under CC BY-SA 4.0, retaining attribution to
+both Tatoeba and wordfreq. No wordfreq Python implementation is redistributed.
+
+Statistics are approximate language patterns, not assertions of correctness.
+The model is provided without warranty; suggestions can be wrong or unsuitable.

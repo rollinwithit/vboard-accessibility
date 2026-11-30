@@ -1,0 +1,26 @@
+name: checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  offline-checks:
+    name: manifest, syntax and offline tests
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Manifest and syntax
+        run: bash tools/check-project.sh
+      - name: Offline test suites
+        run: bash tools/test-project.sh
+      - name: No author-machine wording in the public tree
+        run: |
+          # The pattern names the author's old hostname; this workflow file is excluded so it does not match itself.
+          ! grep -rIl -E '/home/[a-z]+/|mspc' --exclude-dir=.git --exclude-dir=.github --exclude='*.json' --exclude='NEXT-WORD-AUTHORS.txt' .

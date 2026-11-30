@@ -1,0 +1,44 @@
+name: Bug report
+description: Something refused, failed or behaved wrongly
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks. Short and exact beats long and vague: the installer's own message usually says what happened.
+        **Never paste your passphrase, vault file or clipboard contents.**
+  - type: input
+    id: system
+    attributes:
+      label: Distribution, desktop and Vboard version
+      placeholder: "CachyOS, KDE Plasma 6.3 Wayland, vboard 2.7.0-1"
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: The exact command and its complete output
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: Output of `bash deliverables/vboard-install-all.sh --status`
+      render: shell
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+  - type: dropdown
+    id: input
+    attributes:
+      label: How do you operate the computer?
+      description: Helps us test the right way.
+      options:
+        - Mouse or trackball, single clicks
+        - Head pointer or eye gaze
+        - Switch or scanning
+        - Touchscreen
+        - Physical keyboard available too
+        - Other (say in the description)
